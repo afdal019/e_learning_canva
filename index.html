@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Desain Grafis | Canva</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{--green:#176b52;--green2:#279477;--yellow:#ffd45c;--ink:#173b35;--muted:#6b817b;--paper:#fffdf6;--bg:#f1f7f3;--line:#dce9e1;--shadow:0 14px 35px #174d3515}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito, sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.topbar{height:72px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%;box-shadow:0 3px 18px #123b2a0c;position:sticky;top:0;z-index:20}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:18px}.brand-mark{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,#1b795d,#35b28c);display:grid;place-items:center;color:#fff;font-size:22px}
+.top-actions{display:flex;align-items:center;gap:14px}.progress-wrap{width:145px}.progress-label{font-size:11px;color:var(--muted);font-weight:800;display:flex;justify-content:space-between;margin-bottom:5px}.progress{height:7px;border-radius:20px;background:#e8f0eb;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#279477,#ffd45c);transition:.3s}
+.layout{display:grid;grid-template-columns:260px 1fr;max-width:1440px;margin:auto;min-height:calc(100vh - 72px)}
+.sidebar{padding:25px 17px;background:#fff;border-right:1px solid var(--line)}.side-title{font-size:11px;letter-spacing:1.5px;color:#91a49b;font-weight:900;padding:10px 13px}.nav-item{border:0;background:transparent;width:100%;display:flex;align-items:center;gap:12px;padding:12px 13px;border-radius:13px;color:#59736a;text-align:left;font-weight:800;margin:3px 0;transition:.2s}.nav-item .ico{width:34px;height:34px;display:grid;place-items:center;background:#f0f6f1;border-radius:11px;font-size:18px}.nav-item:hover,.nav-item.active{background:#eaf6ef;color:var(--green)}.nav-item.active .ico{background:var(--green);color:white}.side-note{margin:28px 7px 0;padding:16px;border-radius:17px;background:#fff7dd;font-size:13px;line-height:1.5;color:#80621d}
+main{padding:34px clamp(18px,4vw,58px) 60px;min-width:0}.page{display:none;animation:fade .3s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.eyebrow{color:var(--green2);font-weight:900;text-transform:uppercase;letter-spacing:1.6px;font-size:12px}.page-title{font:800 clamp(27px,4vw,39px) Poppins;margin:8px 0 8px;letter-spacing:-1.2px}.lead{color:var(--muted);font-size:16px;line-height:1.7;max-width:760px}
+.hero{background:linear-gradient(115deg,#125a49,#20876a 58%,#46b58c);color:white;border-radius:27px;padding:clamp(25px,5vw,55px);position:relative;overflow:hidden;box-shadow:var(--shadow);min-height:310px;display:flex;align-items:center}.hero:after{content:"✦";position:absolute;font-size:300px;right:5%;top:-65px;color:#ffffff12}.hero-content{max-width:650px;position:relative;z-index:1}.hero .eyebrow{color:#ffe28b}.hero h1{font:900 clamp(32px,5vw,54px) Poppins;line-height:1.15;margin:12px 0}.hero p{font-size:17px;line-height:1.7;color:#e1f5eb;max-width:570px}.hero-art{position:absolute;right:8%;bottom:22px;font-size:clamp(90px,15vw,175px);filter:drop-shadow(0 12px 8px #073c2b55);z-index:1}
+.btn{border:0;border-radius:12px;padding:12px 19px;font-weight:900;transition:.2s;display:inline-flex;align-items:center;gap:8px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--yellow);color:#4d421e}.btn-green{background:var(--green);color:white}.btn-light{background:#edf5ef;color:var(--green)}.btn-outline{background:white;border:1px solid var(--line);color:var(--green)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:32px 0 15px}.section-head h2{font:800 21px Poppins;margin:0}.section-head p{color:var(--muted);margin:5px 0 0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{border:1px solid var(--line);background:white;border-radius:19px;padding:19px;text-align:left;box-shadow:0 6px 20px #143b2810;transition:.2s;min-height:155px;color:var(--ink)}.tile:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9d4bd}.tile-icon{width:47px;height:47px;border-radius:15px;display:grid;place-items:center;font-size:24px;background:#eaf6ef;margin-bottom:13px}.tile strong{display:block;font:800 15px Poppins;margin-bottom:5px}.tile small{color:var(--muted);font-size:13px;line-height:1.5}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 7px 22px #143b2809;margin:17px 0}.card h3{font:800 18px Poppins;margin:0 0 10px}.card p{line-height:1.7;color:#526c62}.callout{background:#fff7df;border-left:4px solid #efbd42;padding:14px 17px;border-radius:10px;color:#70591e;line-height:1.6;margin:16px 0}
+.objectives{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.objective{display:flex;gap:13px;align-items:flex-start;padding:17px;background:#fff;border:1px solid var(--line);border-radius:16px}.check{background:#e4f4e9;color:var(--green);width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:900}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.visual{background:linear-gradient(135deg,#e4f6ed,#fdf3cf);border-radius:18px;min-height:180px;display:grid;place-items:center;font-size:90px}
+.steps{counter-reset:step;display:grid;gap:12px}.step{display:flex;gap:15px;align-items:flex-start;background:white;border:1px solid var(--line);padding:16px;border-radius:15px}.step:before{counter-increment:step;content:counter(step);background:var(--green);color:white;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;font-weight:900;flex:none}
+.element-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.element{border:1px solid var(--line);background:#fff;border-radius:15px;padding:15px 8px;text-align:center;cursor:pointer}.element:hover,.element.selected{border-color:var(--green2);background:#edfaf2}.element b{display:block;font-size:25px;margin-bottom:6px}.element span{font-weight:900;font-size:13px}.element-detail{background:#eaf6ef;padding:16px;border-radius:14px;margin-top:14px;min-height:70px;line-height:1.6}
+.quiz-q{font:800 18px Poppins;margin-bottom:15px}.option{display:block;width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:left;margin:9px 0;font-weight:700;color:var(--ink)}.option:hover{border-color:var(--green2);background:#f5fbf7}.option.chosen{border:2px solid var(--green);background:#eaf6ef}.option.correct{border-color:#299a63;background:#e6f7ed}.option.wrong{border-color:#d65c5c;background:#fff0ef}.feedback{padding:14px;border-radius:12px;margin-top:12px;line-height:1.5}.feedback.good{background:#e6f7ed;color:#17633f}.feedback.bad{background:#fff0ef;color:#9b3838}
+.builder{display:grid;grid-template-columns: minmax(0,1fr) minmax(260px,.85fr);gap:18px}.field{margin:12px 0}.field label{display:block;font-weight:900;font-size:13px;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fbfdfb;color:var(--ink)}.poster{aspect-ratio:4/5;max-width:340px;width:100%;margin:auto;background:#3c9b8f;color:white;border:10px solid #fff;box-shadow:0 10px 28px #173b3525;display:flex;flex-direction:column;justify-content:space-between;padding:23px;text-align:center;position:relative;overflow:hidden}.poster:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#ffdc62;opacity:.95;right:-65px;top:-65px}.poster>*{position:relative}.poster .poster-label{font-size:11px;letter-spacing:3px;font-weight:900}.poster h2{font:900 29px Poppins;line-height:1.15;margin:auto 0}.poster p{font-weight:700}.poster .poster-date{font-size:13px;background:#ffffff25;padding:9px;border-radius:8px}
+.reflection textarea{min-height:75px}
+.footer-nav{display:flex;justify-content:space-between;gap:12px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.toast{position:fixed;bottom:20px;right:20px;background:#173b35;color:white;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:40}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:sticky;top:72px;z-index:15;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;overflow-x:auto;display:flex;gap:5px}.side-title,.side-note{display:none}.nav-item{width:auto;white-space:nowrap;padding:7px 10px;margin:0;font-size:12px}.nav-item .ico{width:29px;height:29px;font-size:15px}.grid{grid-template-columns:repeat(2,1fr)}main{padding-top:24px}}
+@media(max-width:600px){.topbar{height:62px;padding:0 15px}.progress-wrap{width:95px}.layout{min-height:calc(100vh - 62px)}.sidebar{top:62px}.nav-item{font-size:0;gap:0;padding:6px}.nav-item .ico{width:35px;height:35px}.brand{font-size:15px}.brand-mark{width:34px;height:34px}.grid{grid-template-columns:1fr 1fr;gap:10px}.tile{padding:14px;min-height:145px}.hero{min-height:330px}.hero-art{right:5%;bottom:8px;opacity:.35}.objectives,.two-col,.builder{grid-template-columns:1fr}.element-grid{grid-template-columns:repeat(3,1fr)}.page-title{font-size:27px}.card{padding:17px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="brand-mark">✦</div><span>Ruang Belajar <span style="color:#279477">Canva</span></span></div>
+ <div class="top-actions"><div class="progress-wrap"><div class="progress-label"><span>Progress belajar</span><span id="progressText">0%</span></div><div class="progress"><span id="progressBar"></span></div></div></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+ <div class="side-title">MENU PEMBELAJARAN</div>
+ <button class="nav-item active" data-page="home"><span class="ico">⌂</span>Beranda</button>
+ <button class="nav-item" data-page="tujuan"><span class="ico">🎯</span>Tujuan</button>
+ <button class="nav-item" data-page="pengertian"><span class="ico">✏️</span>Pengertian</button>
+ <button class="nav-item" data-page="canva"><span class="ico">🎨</span>Mengenal Canva</button>
+ <button class="nav-item" data-page="unsur"><span class="ico">🧩</span>Unsur Desain</button>
+ <button class="nav-item" data-page="langkah"><span class="ico">📋</span>Langkah Poster</button>
+ <button class="nav-item" data-page="kuis"><span class="ico">❓</span>Kuis</button>
+ <button class="nav-item" data-page="praktik"><span class="ico">🖼️</span>Praktik</button>
+ <button class="nav-item" data-page="umpan"><span class="ico">💬</span>Umpan Balik</button>
+ <button class="nav-item" data-page="kesimpulan"><span class="ico">💡</span>Kesimpulan</button>
+</aside>
+<main>
+<section class="page active" id="home">
+ <div class="hero"><div class="hero-content"><div class="eyebrow">Media pembelajaran interaktif • SMP</div><h1>Belajar Desain Grafis Menggunakan Canva</h1><p>Yuk, belajar membuat poster yang menarik, kreatif, dan mudah dibaca. Pelajari materinya, coba aktivitasnya, lalu buat poster versimu sendiri!</p><button class="btn btn-primary" onclick="go('tujuan')">Ayo mulai belajar <span>→</span></button></div><div class="hero-art">🎨</div></div>
+ <div class="section-head"><div><h2>Jelajahi pembelajaran</h2><p>Pilih ikon untuk membuka bagian yang ingin kamu pelajari.</p></div></div>
+ <div class="grid">
+  <button class="tile" onclick="go('tujuan')"><div class="tile-icon">🎯</div><strong>Tujuan Pembelajaran</strong><small>Kenali kemampuan yang akan kamu capai.</small></button>
+  <button class="tile" onclick="go('pengertian')"><div class="tile-icon">✏️</div><strong>Pengertian Desain Grafis</strong><small>Pahami pesan melalui elemen visual.</small></button>
+  <button class="tile" onclick="go('canva')"><div class="tile-icon">🎨</div><strong>Mengenal Canva</strong><small>Kenali fitur dasar Canva.</small></button>
+  <button class="tile" onclick="go('unsur')"><div class="tile-icon">🧩</div><strong>Unsur Dasar Desain</strong><small>Warna, kontras, tipografi, tata letak, dan gambar.</small></button>
+  <button class="tile" onclick="go('langkah')"><div class="tile-icon">📋</div><strong>Langkah Membuat Poster</strong><small>Ikuti proses membuat poster kegiatan.</small></button>
+  <button class="tile" onclick="go('kuis')"><div class="tile-icon">❓</div><strong>Kuis Pemahaman</strong><small>Uji pemahamanmu dan lihat skor.</small></button>
+  <button class="tile" onclick="go('praktik')"><div class="tile-icon">🖼️</div><strong>Praktik Desain</strong><small>Buat poster sederhana dengan pratinjau.</small></button>
+  <button class="tile" onclick="go('umpan')"><div class="tile-icon">💬</div><strong>Umpan Balik</strong><small>Lihat saran berdasarkan hasil belajarmu.</small></button>
+  <button class="tile" onclick="go('kesimpulan')"><div class="tile-icon">💡</div><strong>Kesimpulan & Refleksi</strong><small>Rangkum dan renungkan pengalaman belajar.</small></button>
+ </div>
+ <div class="callout">💡 <b>Petunjuk:</b> Gunakan ikon menu untuk berpindah halaman. Pelajari materi secara berurutan, kerjakan kuis, lalu selesaikan praktik membuat poster.</div>
+</section>
+<section class="page" id="tujuan">
+ <div class="eyebrow">Bagian 01 • Target belajar</div><h1 class="page-title">Tujuan Pembelajaran 🎯</h1><p class="lead">Setelah mengikuti pembelajaran ini, siswa diharapkan mampu:</p>
+ <div class="objectives">
+  <div class="objective"><span class="check">✓</span><div><b>Menjelaskan pengertian desain grafis.</b><div class="lead" style="font-size:13px">Memahami fungsi desain grafis sebagai media penyampaian pesan.</div></div></div>
+  <div class="objective"><span class="check">✓</span><div><b>Mengenali unsur-unsur dasar desain.</b><div class="lead" style="font-size:13px">Mengidentifikasi warna, kontras, tipografi, tata letak, dan gambar.</div></div></div>
+  <div class="objective"><span class="check">✓</span><div><b>Menggunakan fitur dasar Canva.</b><div class="lead" style="font-size:13px">Mengenal template, elemen, teks, unggahan, dan unduh.</div></div></div>
+  <div class="objective"><span class="check">✓</span><div><b>Membuat poster kegiatan sekolah.</b><div class="lead" style="font-size:13px">Menghasilkan poster yang menarik dan mudah dibaca.</div></div></div>
+ </div><div class="callout">Selesaikan seluruh bagian pembelajaran agar kamu dapat mencapai tujuan tersebut.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('home')">← Beranda</button><button class="btn btn-green" onclick="go('pengertian')">Materi berikutnya →</button></div>
+</section>
+<section class="page" id="pengertian">
+ <div class="eyebrow">Bagian 02 • Materi</div><h1 class="page-title">Apa Itu Desain Grafis? ✏️</h1>
+ <div class="two-col"><div class="card"><h3>Pengertian</h3><p>Desain grafis adalah proses menyampaikan informasi atau pesan melalui perpaduan teks, gambar, warna, dan tata letak.</p><p>Desain yang baik tidak hanya terlihat menarik, tetapi juga membantu orang memahami informasi dengan jelas.</p></div><div class="visual">🖌️</div></div>
+ <div class="card"><h3>Contoh penerapan desain grafis</h3><div class="grid"><div class="tile"><div class="tile-icon">📢</div><strong>Poster kegiatan</strong><small>Informasi acara sekolah.</small></div><div class="tile"><div class="tile-icon">📄</div><strong>Brosur & pamflet</strong><small>Informasi produk atau kegiatan.</small></div><div class="tile"><div class="tile-icon">📊</div><strong>Infografis</strong><small>Informasi dalam bentuk visual.</small></div></div></div>
+ <div class="callout">Ingat: poster yang baik harus menarik perhatian sekaligus menyampaikan informasi dengan jelas.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('tujuan')">← Sebelumnya</button><button class="btn btn-green" onclick="go('canva')">Berikutnya →</button></div>
+</section>
+<section class="page" id="canva">
+ <div class="eyebrow">Bagian 03 • Materi</div><h1 class="page-title">Mengenal Canva 🎨</h1>
+ <div class="two-col"><div class="card"><h3>Apa itu Canva?</h3><p>Canva adalah platform desain grafis yang memudahkan pengguna membuat poster, presentasi, brosur, dan berbagai desain lainnya. Canva menyediakan templat serta fitur untuk menambahkan teks, gambar, ikon, dan warna.</p><a class="btn btn-green" href="https://www.canva.com" target="_blank" rel="noopener">Buka Canva ↗</a></div><div class="visual">🌈</div></div>
+ <div class="section-head"><div><h2>Fitur dasar Canva</h2><p>Pilih ikon fitur untuk melihat kegunaannya.</p></div></div>
+ <div class="grid">
+  <button class="tile" onclick="showFeature('Template','Memilih template atau templat desain yang sudah tersedia agar proses desain lebih mudah.')"><div class="tile-icon">▦</div><strong>Template</strong><small>Memilih templat desain.</small></button>
+  <button class="tile" onclick="showFeature('Uploads','Memasukkan gambar milik sendiri ke dalam desain.')"><div class="tile-icon">⬆️</div><strong>Uploads</strong><small>Memasukkan gambar sendiri.</small></button>
+  <button class="tile" onclick="showFeature('Elements','Menambahkan bentuk, ikon, garis, dan ilustrasi.')"><div class="tile-icon">✧</div><strong>Elements</strong><small>Menambahkan bentuk dan ikon.</small></button>
+  <button class="tile" onclick="showFeature('Text','Menambahkan judul, subjudul, dan informasi kegiatan.')"><div class="tile-icon">T</div><strong>Text</strong><small>Menambahkan judul dan informasi.</small></button>
+  <button class="tile" onclick="showFeature('Download / Share','Mengunduh hasil desain atau membagikannya kepada orang lain.')"><div class="tile-icon">⤓</div><strong>Download / Share</strong><small>Mengunduh atau membagikan desain.</small></button>
+ </div><div class="element-detail" id="featureDetail">👆 Klik salah satu fitur di atas untuk melihat penjelasannya.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('pengertian')">← Sebelumnya</button><button class="btn btn-green" onclick="go('unsur')">Berikutnya →</button></div>
+</section>
+<section class="page" id="unsur">
+ <div class="eyebrow">Bagian 04 • Eksplorasi</div><h1 class="page-title">Unsur Dasar Desain 🧩</h1><p class="lead">Klik setiap unsur untuk memahami perannya dalam membuat poster.</p>
+ <div class="element-grid">
+  <button class="element" onclick="elementInfo('Warna','Membangun suasana dan menarik perhatian. Pilih warna yang serasi dan tidak berlebihan.','🎨')"><b>🎨</b><span>Warna</span></button>
+  <button class="element" onclick="elementInfo('Kontras','Membedakan teks dengan latar belakang agar informasi mudah dibaca.','◐')"><b>◐</b><span>Kontras</span></button>
+  <button class="element" onclick="elementInfo('Tipografi','Pemilihan jenis dan ukuran huruf agar tulisan mudah dibaca.','Aa')"><b>Aa</b><span>Tipografi</span></button>
+  <button class="element" onclick="elementInfo('Tata letak','Mengatur posisi teks dan gambar agar rapi serta memiliki urutan yang jelas.','▦')"><b>▦</b><span>Tata letak</span></button>
+  <button class="element" onclick="elementInfo('Gambar','Mendukung pesan yang disampaikan dan membuat poster lebih menarik.','🖼️')"><b>🖼️</b><span>Gambar</span></button>
+ </div><div class="element-detail" id="elementDetail">Pilih salah satu unsur desain di atas. Penjelasannya akan muncul di sini.</div>
+ <div class="card"><h3>Mini tantangan</h3><p>Jika tulisan poster berwarna kuning muda di atas latar putih sehingga sulit dibaca, unsur apa yang perlu diperbaiki?</p><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn btn-outline" onclick="miniAnswer(false)">Tata letak</button><button class="btn btn-outline" onclick="miniAnswer(true)">Kontras</button><button class="btn btn-outline" onclick="miniAnswer(false)">Gambar</button></div><div id="miniFeedback" style="margin-top:12px;font-weight:800"></div></div>
+ <div class="callout">Tips: gunakan warna yang serasi, batasi jenis huruf, dan jangan memenuhi poster dengan terlalu banyak elemen.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('canva')">← Sebelumnya</button><button class="btn btn-green" onclick="go('langkah')">Berikutnya →</button></div>
+</section>
+<section class="page" id="langkah">
+ <div class="eyebrow">Bagian 05 • Panduan praktik</div><h1 class="page-title">Langkah Membuat Poster 📋</h1><p class="lead">Ikuti tahapan berikut untuk membuat poster kegiatan sekolah menggunakan Canva.</p>
+ <div class="steps">
+  <div class="step"><div><b>Buka Canva dan pilih templat poster.</b><div class="lead" style="font-size:14px">Masuk ke Canva, lalu cari desain poster yang sesuai dengan kebutuhan.</div></div></div>
+  <div class="step"><div><b>Tambahkan judul dan informasi kegiatan.</b><div class="lead" style="font-size:14px">Cantumkan nama kegiatan, tanggal, dan tempat pelaksanaan.</div></div></div>
+  <div class="step"><div><b>Pilih warna, huruf, dan gambar yang sesuai.</b><div class="lead" style="font-size:14px">Gunakan elemen visual yang mendukung pesan poster.</div></div></div>
+  <div class="step"><div><b>Rapikan desain agar menarik dan mudah dibaca.</b><div class="lead" style="font-size:14px">Periksa kembali ukuran huruf, kontras, dan tata letak.</div></div></div>
+  <div class="step"><div><b>Unduh poster setelah selesai.</b><div class="lead" style="font-size:14px">Simpan hasil desain dan bagikan sesuai petunjuk guru.</div></div></div>
+ </div><div class="callout">Contoh tema latihan: poster “Pekan Kreativitas Siswa”. Pastikan informasi kegiatan terlihat jelas.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('unsur')">← Sebelumnya</button><button class="btn btn-green" onclick="go('kuis')">Kerjakan kuis →</button></div>
+</section>
+<section class="page" id="kuis">
+ <div class="eyebrow">Bagian 06 • Evaluasi</div><h1 class="page-title">Kuis Pemahaman ❓</h1><p class="lead">Jawab pertanyaan berikut. Pilih satu jawaban yang paling tepat, lalu tekan tombol periksa.</p>
+ <div class="card" id="quizCard"><div id="quizCount" class="eyebrow">Pertanyaan 1 dari 5</div><div class="quiz-q" id="quizQuestion"></div><div id="quizOptions"></div><button class="btn btn-green" id="checkBtn" onclick="checkAnswer()">Periksa jawaban</button><div id="quizFeedback"></div><div style="display:flex;justify-content:space-between;margin-top:18px"><button class="btn btn-light" id="prevQ" onclick="prevQuestion()" disabled>← Sebelumnya</button><button class="btn btn-outline" id="nextQ" onclick="nextQuestion()" disabled>Berikutnya →</button></div></div>
+ <div id="quizResult" class="card" style="display:none"></div>
+</section>
+<section class="page" id="praktik">
+ <div class="eyebrow">Bagian 07 • Aktivitas membuat karya</div><h1 class="page-title">Praktik Desain Poster 🖼️</h1><p class="lead">Buat poster digital bertema “Kegiatan Sekolahku”. Isi informasi di bawah dan lihat perubahan desain secara langsung.</p>
+ <div class="builder"><div class="card"><h3>Isi informasi poster</h3>
+  <div class="field"><label>Nama / judul kegiatan</label><input id="posterTitle" value="Pekan Kreativitas Siswa" maxlength="48" oninput="updatePoster()"></div>
+  <div class="field"><label>Tanggal kegiatan</label><input id="posterDate" value="20 Januari 2027" maxlength="35" oninput="updatePoster()"></div>
+  <div class="field"><label>Tempat kegiatan</label><input id="posterPlace" value="Aula Sekolah" maxlength="35" oninput="updatePoster()"></div>
+  <div class="field"><label>Pesan singkat</label><textarea id="posterMessage" rows="3" maxlength="90" oninput="updatePoster()">Tunjukkan kreativitas dan karyamu!</textarea></div>
+  <div class="field"><label>Warna poster</label><select id="posterColor" onchange="updatePoster()"><option value="#3c9b8f">Hijau toska</option><option value="#315b9b">Biru</option><option value="#9a4e7c">Ungu</option><option value="#b45c32">Oranye</option><option value="#286b4e">Hijau</option></select></div>
+  <button class="btn btn-green" onclick="downloadPoster()">⬇ Unduh poster PNG</button>
+ </div><div class="card"><h3>Pratinjau poster</h3><div class="poster" id="posterPreview"><div class="poster-label">KAMU DIUNDANG!</div><h2 id="previewTitle">Pekan Kreativitas Siswa</h2><p id="previewMessage">Tunjukkan kreativitas dan karyamu!</p><div class="poster-date"><span id="previewDate">20 Januari 2027</span><br>📍 <span id="previewPlace">Aula Sekolah</span></div></div><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:15px">Pratinjau akan berubah saat kamu mengisi formulir.</p></div></div>
+ <div class="callout">Checklist sebelum selesai: poster memiliki judul kegiatan, tanggal dan tempat, ilustrasi/gambar yang relevan, serta warna dan huruf yang mudah dibaca. Gunakan Canva untuk menambahkan gambar/ilustrasi lebih lanjut.</div>
+ <div class="card"><h3>Penilaian mandiri</h3><p>Centang jika poster buatanmu sudah memenuhi kriteria berikut.</p><label><input type="checkbox" class="rubric"> Judul kegiatan terlihat jelas</label><br><br><label><input type="checkbox" class="rubric"> Tanggal dan tempat sudah dicantumkan</label><br><br><label><input type="checkbox" class="rubric"> Gambar atau ilustrasi sesuai tema</label><br><br><label><input type="checkbox" class="rubric"> Warna dan huruf mudah dibaca</label><p id="rubricCount" style="font-weight:900;color:var(--green)">0 dari 4 kriteria terpenuhi.</p></div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('kuis')">← Kembali ke kuis</button><button class="btn btn-green" onclick="go('umpan')">Lihat umpan balik →</button></div>
+</section>
+<section class="page" id="umpan">
+ <div class="eyebrow">Bagian 08 • Evaluasi diri</div><h1 class="page-title">Umpan Balik & Perbaikan 💬</h1><p class="lead">Gunakan hasil kuis dan checklist praktik untuk mengetahui bagian yang sudah baik dan bagian yang masih perlu diperbaiki.</p>
+ <div class="grid"><div class="tile"><div class="tile-icon">🏅</div><strong>Hasil kuis</strong><small id="feedbackQuiz">Kamu belum menyelesaikan kuis.</small></div><div class="tile"><div class="tile-icon">📝</div><strong>Praktik poster</strong><small id="feedbackPractice">Checklist praktik belum diisi.</small></div><div class="tile"><div class="tile-icon">💡</div><strong>Saran belajar</strong><small id="feedbackAdvice">Selesaikan kuis dan praktik untuk mendapatkan saran.</small></div></div>
+ <div class="card"><h3>Panduan perbaikan</h3><ul style="line-height:2;color:#526c62"><li>Jika jawaban kuis benar, lanjutkan ke tahap berikutnya.</li><li>Jika jawaban belum tepat, pelajari kembali materi terkait.</li><li>Jika poster sulit dibaca, perbaiki ukuran huruf dan kontras.</li><li>Jika tata letak kurang rapi, atur kembali posisi teks dan gambar.</li></ul><button class="btn btn-outline" onclick="go('kuis')">Ulangi kuis</button> <button class="btn btn-outline" onclick="go('praktik')">Perbaiki poster</button></div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('praktik')">← Sebelumnya</button><button class="btn btn-green" onclick="go('kesimpulan')">Kesimpulan →</button></div>
+</section>
+<section class="page" id="kesimpulan">
+ <div class="eyebrow">Bagian 09 • Penutup</div><h1 class="page-title">Kesimpulan & Refleksi 💡</h1>
+ <div class="card"><h3>Kesimpulan</h3><p>Desain grafis membantu menyampaikan pesan secara visual. Dengan Canva, siswa dapat membuat poster melalui pemilihan templat, pengaturan teks, warna, gambar, dan tata letak. Poster yang baik harus menarik sekaligus mudah dipahami.</p></div>
+ <div class="card reflection"><h3>Refleksi diri</h3><p>Jawab pertanyaan berikut berdasarkan pengalaman belajarmu.</p><div class="field"><label>1. Apa hal baru yang kamu pelajari?</label><textarea id="reflect1" placeholder="Tuliskan jawabanmu..."></textarea></div><div class="field"><label>2. Bagian mana yang paling mudah dan paling sulit?</label><textarea id="reflect2" placeholder="Tuliskan jawabanmu..."></textarea></div><div class="field"><label>3. Apa yang akan kamu perbaiki dari poster buatanmu?</label><textarea id="reflect3" placeholder="Tuliskan jawabanmu..."></textarea></div><button class="btn btn-green" onclick="saveReflection()">Simpan refleksi</button><span id="reflectStatus" style="font-size:13px;margin-left:10px;color:var(--green)"></span></div>
+ <div class="callout">🎉 Selamat! Kamu telah menyelesaikan rangkaian pembelajaran desain grafis menggunakan Canva.</div>
+ <div class="footer-nav"><button class="btn btn-light" onclick="go('umpan')">← Sebelumnya</button><button class="btn btn-primary" onclick="go('home')">⌂ Kembali ke beranda</button></div>
+</section>
+</main></div>
+<div class="toast" id="toast"></div>
+<script>
+const pages=['home','tujuan','pengertian','canva','unsur','langkah','kuis','praktik','umpan','kesimpulan'];
+let visited=new Set(['home']);
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.page===id));visited.add(id);updateProgress();window.scrollTo({top:0,behavior:'smooth'});if(id==='umpan')updateFeedback();}
+document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function updateProgress(){let n=Math.max(0,visited.size-1),pct=Math.round(n/(pages.length-1)*100);document.getElementById('progressBar').style.width=pct+'%';document.getElementById('progressText').textContent=pct+'%';}
+function showFeature(name,desc){document.getElementById('featureDetail').innerHTML='<b>'+name+':</b> '+desc;}
+function elementInfo(name,desc,icon){document.getElementById('elementDetail').innerHTML='<b>'+icon+' '+name+'</b><br>'+desc;document.querySelectorAll('.element').forEach(e=>e.classList.remove('selected'));event.currentTarget.classList.add('selected');}
+function miniAnswer(ok){document.getElementById('miniFeedback').textContent=ok?'✓ Tepat! Kontras membantu teks terlihat jelas dari latar belakang.':'Belum tepat. Coba pikirkan unsur yang membuat teks mudah dibedakan dari latar belakang.';document.getElementById('miniFeedback').style.color=ok?'#187447':'#a34836';}
+const questions=[
+ {q:'Apa fungsi utama desain grafis?',o:['Menghias tanpa tujuan','Menyampaikan pesan melalui elemen visual','Memenuhi halaman dengan gambar','Menggunakan sebanyak mungkin warna'],a:1,e:'Desain grafis memadukan teks, gambar, warna, dan tata letak untuk menyampaikan pesan.'},
+ {q:'Fitur Canva untuk menambahkan tulisan adalah …',o:['Text','Uploads','Download','Share'],a:0,e:'Text digunakan untuk menambahkan judul, subjudul, dan informasi.'},
+ {q:'Mengapa kontras penting dalam poster?',o:['Agar tulisan sulit dibaca','Agar poster terlihat penuh','Agar teks mudah dibedakan dari latar belakang','Agar semua elemen berukuran sama'],a:2,e:'Kontras membuat teks lebih mudah dibedakan dari latar belakang.'},
+ {q:'Fitur Canva untuk memasukkan gambar milik sendiri adalah …',o:['Template','Uploads','Text','Share'],a:1,e:'Uploads digunakan untuk memasukkan gambar milik sendiri.'},
+ {q:'Apa yang perlu dilakukan setelah merapikan desain poster?',o:['Menghapus semua teks','Memenuhi poster dengan warna','Mengunduh poster setelah selesai','Mengubah semua huruf menjadi kecil'],a:2,e:'Setelah diperiksa dan dirapikan, poster dapat diunduh atau dibagikan.'}
+];
+let qi=0,answers={},quizScore=null;
+function renderQuestion(){let q=questions[qi];document.getElementById('quizCount').textContent=`Pertanyaan ${qi+1} dari ${questions.length}`;document.getElementById('quizQuestion').textContent=(qi+1)+'. '+q.q;document.getElementById('quizOptions').innerHTML=q.o.map((v,i)=>`<button class="option ${answers[qi]===i?'chosen':''}" onclick="choose(${i})">${String.fromCharCode(65+i)}. ${v}</button>`).join('');document.getElementById('quizFeedback').innerHTML='';document.getElementById('checkBtn').disabled=answers[qi]===undefined;document.getElementById('prevQ').disabled=qi===0;document.getElementById('nextQ').disabled=answers[qi]===undefined;document.getElementById('nextQ').textContent=qi===questions.length-1?'Lihat hasil →':'Berikutnya →';document.getElementById('quizResult').style.display='none';}
+function choose(i){answers[qi]=i;renderQuestion();}
+function checkAnswer(){if(answers[qi]===undefined)return;let q=questions[qi],ok=answers[qi]===q.a;document.getElementById('quizOptions').querySelectorAll('.option').forEach((b,i)=>{if(i===q.a)b.classList.add('correct');if(i===answers[qi]&&!ok)b.classList.add('wrong')});document.getElementById('quizFeedback').innerHTML=`<div class="feedback ${ok?'good':'bad'}">${ok?'✓ Jawaban benar!':'✗ Jawaban belum tepat.'} ${q.e}</div>`;document.getElementById('nextQ').disabled=false;document.getElementById('checkBtn').disabled=true;}
+function prevQuestion(){if(qi>0){qi--;renderQuestion()}}
+function nextQuestion(){if(qi<questions.length-1){qi++;renderQuestion()}else{quizScore=questions.reduce((s,q,i)=>s+(answers[i]===q.a?1:0),0);showQuizResult();}}
+function showQuizResult(){document.getElementById('quizCard').style.display='none';let r=document.getElementById('quizResult');r.style.display='block';r.innerHTML=`<div style="font-size:45px">🏆</div><h2 style="font:800 25px Poppins">Kuis selesai!</h2><p>Skor kamu</p><div style="font:900 48px Poppins;color:var(--green)">${quizScore*20}/100</div><p>${quizScore>=4?'Bagus sekali! Kamu sudah memahami materi dengan baik.':quizScore>=3?'Usaha yang baik! Pelajari kembali bagian yang masih keliru.':'Jangan menyerah. Baca kembali materi, lalu coba lagi.'}</p><button class="btn btn-green" onclick="retryQuiz()">Ulangi kuis</button> <button class="btn btn-outline" onclick="go('umpan')">Lihat umpan balik</button>`;updateProgress();}
+function retryQuiz(){qi=0;answers={};quizScore=null;document.getElementById('quizCard').style.display='block';renderQuestion();}
+function updatePoster(){let val=id=>document.getElementById(id).value;document.getElementById('previewTitle').textContent=val('posterTitle')||'Judul Kegiatan';document.getElementById('previewDate').textContent=val('posterDate')||'Tanggal';document.getElementById('previewPlace').textContent=val('posterPlace')||'Tempat';document.getElementById('previewMessage').textContent=val('posterMessage')||'Pesan kegiatan';document.getElementById('posterPreview').style.background=val('posterColor');}
+document.querySelectorAll('.rubric').forEach(c=>c.addEventListener('change',()=>{let n=[...document.querySelectorAll('.rubric')].filter(x=>x.checked).length;document.getElementById('rubricCount').textContent=n+' dari 4 kriteria terpenuhi.';updateFeedback();}));
+function updateFeedback(){let q=document.getElementById('feedbackQuiz'),p=document.getElementById('feedbackPractice'),a=document.getElementById('feedbackAdvice');q.textContent=quizScore===null?'Kamu belum menyelesaikan kuis.':`Skor ${quizScore*20}/100 (${quizScore} dari 5 jawaban benar).`;let n=[...document.querySelectorAll('.rubric')].filter(x=>x.checked).length;p.textContent=n+'/4 kriteria poster terpenuhi.';a.textContent=quizScore===null?'Kerjakan kuis untuk mendapatkan saran.':quizScore>=4?'Pertahankan pemahamanmu dan pastikan poster memenuhi semua kriteria.':'Pelajari kembali materi yang belum dikuasai, lalu ulangi kuis.';}
+function saveReflection(){document.getElementById('reflectStatus').textContent='✓ Refleksi tersimpan selama halaman ini terbuka.';showToast('Refleksi berhasil disimpan.');}
+function showToast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2300);}
+function downloadPoster(){let title=document.getElementById('posterTitle').value||'Judul Kegiatan',date=document.getElementById('posterDate').value,place=document.getElementById('posterPlace').value,msg=document.getElementById('posterMessage').value,color=document.getElementById('posterColor').value;let c=document.createElement('canvas');c.width=900;c.height=1125;let x=c.getContext('2d');x.fillStyle=color;x.fillRect(0,0,900,1125);x.fillStyle='#ffffff20';x.beginPath();x.arc(800,100,230,0,Math.PI*2);x.fill();x.fillStyle='#fff';x.textAlign='center';x.font='bold 32px sans-serif';x.fillText('KAMU DIUNDANG!',450,170);x.font='bold 70px sans-serif';let words=title.split(' '),lines=[],line='';words.forEach(w=>{let test=line?line+' '+w:w;if(x.measureText(test).width>720){lines.push(line);line=w}else line=test});if(line)lines.push(line);let y=470-(lines.length-1)*45;lines.forEach(l=>{x.fillText(l,450,y);y+=90});x.font='bold 34px sans-serif';let msgLines=wrapCanvasText(x,msg,650);y+=45;msgLines.forEach(l=>{x.fillText(l,450,y);y+=48});x.fillStyle='#ffffff30';x.fillRect(100,850,700,150);x.fillStyle='#fff';x.font='bold 32px sans-serif';x.fillText(date,450,910);x.font='28px sans-serif';x.fillText('📍 '+place,450,970);x.font='22px sans-serif';x.fillText('POSTER KEGIATAN SEKOLAH',450,1070);let a=document.createElement('a');a.download='poster-kegiatan-sekolah.png';a.href=c.toDataURL('image/png');a.click();showToast('Poster PNG berhasil dibuat.');}
+function wrapCanvasText(ctx,text,max){let words=text.split(' '),lines=[],line='';words.forEach(w=>{let t=line?line+' '+w:w;if(ctx.measureText(t).width>max){lines.push(line);line=w}else line=t});if(line)lines.push(line);return lines}
+renderQuestion();updatePoster();updateProgress();
+</script>
+</body></html>
